@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>classwork</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .pandb-1 .pcontainer #Pwork-one {
+        max-width: 1200px;
+        width: 70%;
+        padding-right: 20px;
+        padding-bottom: 20px;
+        padding-top: 40px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        margin-left: 40px;
+      }
+      .pandb-1 .pcontainer .Pwork-one .write-up {
+        background-color: rgba(240, 238, 238, 0.958);
+        align-items: center;
+        padding: 40px;
+        margin: 0 auto;
+        font-size: 12px;
+        font-family: sans-serif;
+        height: 400px;
+      }
+      .pandb-1 .pcontainer .Pwork-one .p-image {
+        height: 400px;
+        width: 160%;
+        background-image: url(https://images.unsplash.com/photo-1761123141836-3b3221dac3e5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxMDR8fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=400);
+        background-position: center;
+        background-size: auto;
+        background-repeat: no-repeat;
+        margin-top: 30px;
+      }
+      .pandb-1 .pcontainer .Pwork-one .write-up h3 {
+        margin-bottom: 5px;
+      }
+      .pandb-1 .pcontainer .Pwork-one .write-up p {
+        margin-bottom: 5px;
+      }
+      .pandb-one .bcontainer #Bwork-one {
+        max-width: 1200px;
+        width: 70%;
+        padding-right: 20px;
+        padding-top: 40px;
+        padding-bottom: 20px;
+        margin-right: 100px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .pandb-one .bcontainer .Bwork-one .write-ups {
+        background-color: rgba(240, 238, 238, 0.958);
+        align-items: center;
+        padding: 20px;
+        margin: 0 auto;
+        font-size: 12px;
+        font-family: sans-serif;
+        height: 400px;
+      }
+      .pandb-one .bcontainer .Bwork-one .B-image {
+        height: 400px;
+        width: 160%;
+        background-image: url(https://images.unsplash.com/photo-1761123141836-3b3221dac3e5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxMDR8fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=400);
+        background-position: center;
+        background-size: auto;
+        background-repeat: no-repeat;
+      }
+      .pandb-one .bcontainer .Bwork-one .write-ups h3 {
+        margin-bottom: 5px;
+      }
+      .pandb-one .bcontainer .Bwork-one .write-ups p {
+        margin-bottom: 5px;
+      }
+      .section {
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .pandb-2 .ppcontainer #pwork-2 {
+        max-width: 1200px;
+        width: 70%;
+        padding-right: 20px;
+        padding-bottom: 20px;
+        padding-top: 20px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        margin-left: 40px;
+      }
+      .pandb-2 .ppcontainer .pwork-2 .write-up2 {
+        background-color: rgba(240, 238, 238, 0.958);
+        align-items: center;
+        padding: 40px;
+        margin: 0 auto;
+        font-size: 12px;
+        font-family: sans-serif;
+        height: 400px;
+      }
+      .pandb-2 .ppcontainer .pwork-2 .p-image2 {
+        height: 400px;
+        width: 160%;
+        background-image: url(https://images.unsplash.com/photo-1761123141836-3b3221dac3e5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxMDR8fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=400);
+        background-position: center;
+        background-size: auto;
+        background-repeat: no-repeat;
+      }
+      .pandb-2 .ppcontainer .pwork-2 .write-up2 h3 {
+        margin-bottom: 5px;
+      }
+      .pandb-2 .ppcontainer .pwork-2 .write-up2 p {
+        margin-bottom: 5px;
+      }
+      .pandb-two .bbcontainer #bwork-two {
+        max-width: 1200px;
+        width: 70%;
+        padding-right: 20px;
+        padding-bottom: 20px;
+        padding-top: 20px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        margin-right: 40px;
+      }
+      .pandb-two .bbcontainer .bwork-two .write-up2 {
+        background-color: rgba(240, 238, 238, 0.958);
+        align-items: center;
+        padding: 40px;
+        margin: 0 auto;
+        font-size: 12px;
+        font-family: sans-serif;
+        height: 400px;
+      }
+      .pandb-two .bbcontainer .bwork-two .B-image2 {
+        height: 400px;
+        width: 160%;
+        background-image: url(https://images.unsplash.com/photo-1761123141836-3b3221dac3e5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxMDR8fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=400);
+        background-position: center;
+        background-size: auto;
+        background-repeat: no-repeat;
+      }
+      .pandb-two .bbcontainer .bwork-two .write-up2 h3 {
+        margin-bottom: 5px;
+      }
+      .pandb-two .bbcontainer .bwork-two .write-up2 p {
+        margin-bottom: 5px;
+      }
+      .sections-2 {
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .pandb-3 .pppcontainer #pwork-3 {
+        max-width: 1200px;
+        width: 70%;
+        padding-right: 20px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        margin-left: 40px;
+      }
+      .pandb-3 .pppcontainer .pwork-3 .write-up3 {
+        background-color: rgba(240, 238, 238, 0.958);
+        align-items: center;
+        padding: 40px;
+        margin: 0 auto;
+        font-size: 12px;
+        font-family: sans-serif;
+        height: 400px;
+      }
+      .pandb-3 .pppcontainer .pwork-3 .p-image3 {
+        height: 400px;
+        width: 160%;
+        background-image: url(https://images.unsplash.com/photo-1761123141836-3b3221dac3e5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxMDR8fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=400);
+        background-position: center;
+        background-size: auto;
+        background-repeat: no-repeat;
+      }
+      .pandb-3 .pppcontainer .pwork-3 .write-up3 h3 {
+        margin-bottom: 5px;
+      }
+      .pandb-3 .pppcontainer .pwork-3 .write-up3 p {
+        margin-bottom: 5px;
+      }
+      .pandb-three .bbbcontainer #bwork-three {
+        max-width: 1200px;
+        width: 70%;
+        padding-right: 20px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        margin-right: 40px;
+      }
+      .pandb-three .bbbcontainer .bwork-three .write-up3 {
+        background-color: rgba(240, 238, 238, 0.958);
+        align-items: center;
+        padding: 40px;
+        margin: 0 auto;
+        font-size: 12px;
+        font-family: sans-serif;
+        height: 400px;
+      }
+      .pandb-three .bbbcontainer .bwork-three .B-image {
+        height: 400px;
+        width: 160%;
+        background-image: url(https://images.unsplash.com/photo-1761123141836-3b3221dac3e5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxMDR8fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=400);
+        background-position: center;
+        background-size: auto;
+        background-repeat: no-repeat;
+      }
+      .pandb-three .bbbcontainer .bwork-three .write-up3 h3 {
+        margin-bottom: 5px;
+      }
+      .pandb-three .bbbcontainer .bwork-three .write-up3 p {
+        margin-bottom: 5px;
+      }
+      .sections-3 {
+        display: flex;
+        justify-content: space-between;
+      }
+      .header-section .left header h3 .right header h3 {
+        display: flex;
+        justify-content: space-between;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="section">
+      <section class="pandb-1">
+        <div class="pcontainer">
+          <div id="Pwork-one">
+            <div class="p-image">
+              <img
+                src="https://images.unsplash.com/photo-1761123141836-3b3221dac3e5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxMDR8fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=400"
+                alt="a setup"
+                height="250px"
+                width="140px"
+              />
+            </div>
+            <div class="write-up">
+              <h3>News Needs to Meet Its Audience Where They Are</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odio
+                delectus iste saepe illum, non fugiat? Praesentium quisquam
+                eveniet illum molestias enim odio quidem.
+              </p>
+              <h4>Dave Rogers in Food</h4>
+              <h5>Jun 14 • 3 min read</h5>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pandb-one">
+        <div class="bcontainer">
+          <div id="Bwork-one">
+            <div class="B-image">
+              <img
+                src="https://images.unsplash.com/photo-1761123141836-3b3221dac3e5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxMDR8fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=400"
+                alt="same "
+                height="250px"
+                width="140px"
+              />
+            </div>
+            <div class="write-ups">
+              <h3>News Needs to Meet Its Audience Where They Are</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odio
+                delectus iste saepe illum, non fugiat? Praesentium quisquam
+                eveniet illum molestias enim odio quidem.
+              </p>
+              <h4>Dave Rogers in Food</h4>
+              <h5>Jun 14 • 3 min read</h5>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="sections-2">
+      <section class="pandb-2">
+        <div class="ppcontainer">
+          <div id="pwork-2">
+            <div class="p-image2">
+              <img
+                src="https://images.unsplash.com/photo-1761123141836-3b3221dac3e5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxMDR8fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=400"
+                alt=""
+                height="250px"
+                width="140px"
+              />
+            </div>
+            <div class="write-up2">
+              <h3>News Needs to Meet Its Audience Where They Are</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odio
+                delectus iste saepe illum, non fugiat? Praesentium quisquam
+                eveniet illum molestias enim odio quidem.
+              </p>
+              <h4>Dave Rogers in Food</h4>
+              <h5>Jun 14 • 3 min read</h5>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="pandb-two">
+        <div class="bbcontainer">
+          <div id="bwork-two">
+            <div class="B-image2">
+              <img
+                src="https://images.unsplash.com/photo-1761123141836-3b3221dac3e5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxMDR8fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=400"
+                alt=""
+                height="250px"
+                width="140px"
+              />
+            </div>
+            <div class="write-up2">
+              <h3>News Needs to Meet Its Audience Where They Are</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odio
+                delectus iste saepe illum, non fugiat? Praesentium quisquam
+                eveniet illum molestias enim odio quidem.
+              </p>
+              <h4>Dave Rogers in Food</h4>
+              <h5>Jun 14 • 3 min read</h5>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="sections-3">
+      <section class="pandb-3">
+        <div class="pppcontainer">
+          <div id="pwork-3">
+            <div class="p-image3">
+              <img
+                src="https://images.unsplash.com/photo-1761123141836-3b3221dac3e5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxMDR8fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=400"
+                alt=""
+                height="250px"
+                width="140px"
+              />
+            </div>
+            <div class="write-up3">
+              <h3>News Needs to Meet Its Audience Where They Are</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odio
+                delectus iste saepe illum, non fugiat? Praesentium quisquam
+                eveniet illum molestias enim odio quidem.
+              </p>
+              <h4>Dave Rogers in Food</h4>
+              <h5>Jun 14 • 3 min read</h5>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="pandb-three">
+        <div class="bbbcontainer">
+          <div id="bwork-three">
+            <div class="B-image3">
+              <img
+                src="https://images.unsplash.com/photo-1761123141836-3b3221dac3e5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxMDR8fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=400"
+                alt=""
+                height="250"
+                width="140px"
+              />
+            </div>
+            <div class="write-up3">
+              <h3>News Needs to Meet Its Audience Where They Are</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odio
+                delectus iste saepe illum, non fugiat? Praesentium quisquam
+                eveniet illum molestias enim odio quidem.
+              </p>
+              <h4>Dave Rogers in Food</h4>
+              <h5>Jun 14 • 3 min read</h5>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
